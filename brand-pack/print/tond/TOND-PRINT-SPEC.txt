@@ -1,0 +1,36 @@
+TOND WRAP LABEL — PRINT SPEC  (KUKU Cafe · Inglewood, CA)
+=====================================================
+
+PRODUCT   Wrap-around label for a 5 fl oz glass woozy bottle (Ø 1.81 in / 46 mm), hand-applied.
+
+TRIM      5.5 × 3 in  (139.7 × 76.2 mm), corner radius 1/8 in.
+BLEED     1/8 in all sides → artwork file is 5.75 × 3.25 in.
+SAFE ZONE 3/32 in inside trim. Closest live text to trim = 1/8 in (bottom lines in the green band).
+SEAM      Bottle circumference is 5.69 in; the 5.5 in label leaves ≈ 3/16 in of bare glass at the closing seam.
+          One continuous piece — print and cut as a single label.
+
+FILES
+  TOND-Wrap-Final.pdf ....................... press file. Page 1 artwork with bleed. Page 2 artwork + dieline (proof only).
+                                              Page 3 dieline only. Text, shapes and logos are vector; the photo and the
+                                              three food illustrations are embedded at 1,190 dpi or more. RGB — please
+                                              convert to your CMYK profile.
+  TOND-Wrap-5.5x3in-bleed-1200dpi.png ....... same as page 1, raster, 6900 × 3900 px (1200 px/in), sRGB.
+  TOND-Wrap-Proof-Sheet.pdf ................. Letter, print at 100%: wraps for a desk test + a 1 in ruler check.
+
+COLOR     Flat colors, no gradients. Critical match is the green.
+  Jade    #17482D   RGB 23/72/45     ≈ PANTONE 3435 C     (band + all dark type/illustration)
+  Cream   #F4F0EC   RGB 244/240/236  (label ground — print it; not paper white)
+  Guava   #CD5647   RGB 205/86/71    ≈ PANTONE 7523 C     (the Farsi word "تند"; HEAT / GOOD ON labels; heat dots)
+  Mustard #E9AB0F   RGB 233/171/15   ≈ PANTONE 7549 C     (the word INGREDIENTS; lotus ornament)
+  Smallest type: ≈ 5 pt, cream reversed out of jade (address line and web address in the band).
+                 Please confirm your minimum for reversed type.
+  Thin lines: 1/150 in (≈ 0.5 pt) jade rules under the three icons on the back.
+
+MATERIAL  White BOPP (or vinyl), waterproof and oil-resistant · matte laminate · permanent all-temperature acrylic adhesive
+          (refrigerated glass, condensation).
+FORMAT    Sheets or roll, whichever is cheaper for hand application.
+QUANTITY  50 now; quote 250 and 500.
+PROOF     PDF proof + one printed sample on the production material before the run.
+
+FONTS     Embedded in the PDF. Dela Gothic One (TOND) · Ygro Sans Beta Book/Medium/Bold (all other Latin text)
+          · Gulzar (Farsi). Nothing to install.

@@ -1,0 +1,180 @@
+/* ============================================================
+   KUKU Brand Pack — tokens (mirror of the design system's colors_and_type.css)
+   Persian Counter & Grill · Inglewood, CA
+   ============================================================ */
+
+/* ---------- Fonts ---------- */
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("../fonts/DelaGothicOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ygro Sans";
+  src: url("../fonts/YgroSansBeta-Book.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ygro Sans";
+  src: url("../fonts/YgroSansBeta-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ygro Sans";
+  src: url("../fonts/YgroSansBeta-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Persian / Farsi script — Gulzar, the only Farsi face (OFL, shipped locally) */
+@font-face {
+  font-family: "Gulzar";
+  src: url("../fonts/Gulzar-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* ---------- Brand colors ---------- */
+  --color-jade:        #17482D;
+  --color-jade-deep:   #0F3220;   /* press states, deep shadows */
+  --color-jade-soft:   #2A6A45;   /* hover, secondary surfaces */
+  --color-mustard:     #E9AB0F;
+  --color-mustard-dim: #C7900A;   /* mustard hover/press */
+  --color-guava:       #CD5647;   /* coral accent, sparingly */
+  --color-guava-deep:  #B0432F;
+  --color-isabelline:  #DDD3D2;   /* soft neutral */
+  --color-isabelline-warm: #EFE6E4;
+  --color-cream:       #F7F1EA;   /* warm paper white */
+  --color-white:       #FFFFFF;
+  --color-ink:         #0F2A1B;   /* text on light */
+
+  /* ---------- Semantic surfaces ---------- */
+  --bg-default:        var(--color-cream);
+  --bg-elevated:       var(--color-white);
+  --bg-inverse:        var(--color-jade);
+  --bg-accent:         var(--color-mustard);
+  --bg-soft:           var(--color-isabelline-warm);
+
+  --fg-default:        var(--color-ink);
+  --fg-muted:          #4A5A4F;
+  --fg-inverse:        var(--color-white);
+  --fg-on-mustard:     var(--color-jade);
+  --fg-on-jade:        var(--color-white);
+  --fg-link:           var(--color-jade);
+  --fg-accent:         var(--color-guava);
+
+  --border-default:    rgba(23, 72, 45, 0.18);
+  --border-strong:     var(--color-jade);
+
+  /* ---------- Typography ---------- */
+  --font-display: "Dela Gothic One", "Ygro Sans", system-ui, sans-serif;
+  --font-body:    "Ygro Sans", "Inter", "Manrope", system-ui, sans-serif;
+  --font-farsi:   "Gulzar", serif;
+
+  /* Display scale (Dela Gothic One — use VERY sparingly) */
+  --display-hero:  clamp(56px, 9vw, 132px); /* @kind font */
+  --display-1:     clamp(44px, 6vw, 88px); /* @kind font */
+  --display-2:     clamp(36px, 5vw, 64px); /* @kind font */
+
+  /* Heading scale (Ygro Sans Bold) */
+  --h1: 48px;
+  --h2: 36px;
+  --h3: 26px;
+  --h4: 20px;
+
+  /* Body scale (Ygro Sans Book / Medium) */
+  --body-lg: 18px;
+  --body:    16px;
+  --body-sm: 14px;
+  --caption: 12px;
+
+  /* ---------- Spacing (8pt-ish base) ---------- */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  24px;
+  --space-6:  32px;
+  --space-7:  48px;
+  --space-8:  64px;
+  --space-9:  96px;
+  --space-10: 128px;
+
+  /* ---------- Radii ---------- */
+  --radius-xs:   4px;
+  --radius-sm:   8px;
+  --radius-md:   14px;
+  --radius-lg:   22px;
+  --radius-pill: 999px;
+  --radius-cartouche: 28px 28px 28px 28px / 60px 60px 60px 60px; /* lozenge-ish */
+
+  /* ---------- Shadows ---------- */
+  --shadow-sm: 0 1px 2px rgba(15, 42, 27, 0.08);
+  --shadow-md: 0 6px 14px -4px rgba(15, 42, 27, 0.18);
+  --shadow-lg: 0 18px 40px -12px rgba(15, 42, 27, 0.28);
+  --shadow-stamp: 4px 4px 0 0 var(--color-jade);   /* hard-edge stamp */
+  --shadow-stamp-mustard: 4px 4px 0 0 var(--color-mustard);
+
+  /* ---------- Motion ---------- */
+  --ease-out: cubic-bezier(0.22, 0.7, 0.25, 1); /* @kind other */
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1); /* @kind other */
+  --dur-fast:   140ms; /* @kind other */
+  --dur-base:   220ms; /* @kind other */
+  --dur-slow:   420ms; /* @kind other */
+}
+
+/* ---------- Element defaults ---------- */
+html, body {
+  background: var(--bg-default);
+  color: var(--fg-default);
+  font-family: var(--font-body);
+  font-size: var(--body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-body);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  margin: 0 0 var(--space-4);
+  color: var(--color-jade);
+  text-wrap: balance;
+}
+h1 { font-size: var(--h1); }
+h2 { font-size: var(--h2); }
+h3 { font-size: var(--h3); }
+h4 { font-size: var(--h4); }
+
+.display, .display-1, .display-2, .display-hero {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+  text-transform: uppercase;
+  color: var(--color-jade);
+}
+.display-hero { font-size: var(--display-hero); }
+.display-1    { font-size: var(--display-1); }
+.display-2    { font-size: var(--display-2); }
+
+p { margin: 0 0 var(--space-4); text-wrap: pretty; }
+p.lead { font-size: var(--body-lg); color: var(--fg-muted); }
+
+small, .caption {
+  font-size: var(--caption);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--fg-muted);
+}
+
+a { color: var(--fg-link); text-decoration: underline; text-underline-offset: 3px; }
+a:hover { color: var(--color-jade-soft); }
+
+.farsi { font-family: var(--font-farsi); direction: rtl; }

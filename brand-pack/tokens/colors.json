@@ -1,0 +1,50 @@
+{
+  "brand": "KUKU",
+  "color": {
+    "jade":            { "hex": "#17482D", "role": "Dominant. ~50% of any composition. Backgrounds, headlines on light, primary buttons." },
+    "jade-deep":       { "hex": "#0F3220", "role": "Press states, deep shadows." },
+    "jade-soft":       { "hex": "#2A6A45", "role": "Hover, secondary surfaces." },
+    "mustard":         { "hex": "#E9AB0F", "role": "Accent. ~30%. CTAs, eyebrows, one highlighted word, ornaments, stamp shadows." },
+    "mustard-dim":     { "hex": "#C7900A", "role": "Mustard hover/press." },
+    "guava":           { "hex": "#CD5647", "role": "Tertiary. 5–10%. Spicy badge, one accent word. Never a background." },
+    "guava-deep":      { "hex": "#B0432F", "role": "Guava press." },
+    "cream":           { "hex": "#F7F1EA", "role": "Default page / paper." },
+    "white":           { "hex": "#FFFFFF", "role": "Cards and content blocks only." },
+    "isabelline":      { "hex": "#DDD3D2", "role": "Soft neutral. Disabled, quiet fills." },
+    "isabelline-warm": { "hex": "#EFE6E4", "role": "Soft warm surface." },
+    "ink":             { "hex": "#0F2A1B", "role": "Body text on light." },
+    "muted":           { "hex": "#4A5A4F", "role": "Captions, secondary text on light." }
+  },
+  "ratio": { "jade": 0.5, "mustard": 0.3, "cream-or-white": 0.2, "guava-max": 0.1 },
+  "font": {
+    "display": { "family": "Dela Gothic One", "weights": [400], "file": "fonts/DelaGothicOne-Regular.ttf", "rule": "Exactly one headline per composition. Uppercase only." },
+    "body":    { "family": "Ygro Sans", "weights": [400, 500, 700], "files": ["fonts/YgroSansBeta-Book.ttf", "fonts/YgroSansBeta-Medium.ttf", "fonts/YgroSansBeta-Bold.ttf"], "fallback": ["Inter", "Manrope"] },
+    "farsi":   { "family": "Gulzar", "weights": [400], "source": "Google Fonts", "direction": "rtl", "rule": "The only Farsi face. ~1.2x the paired Latin, guava on light, mustard on jade. No fallback." }
+  },
+  "typeScale": { "display-hero": 132, "display-1": 88, "display-2": 64, "h1": 48, "h2": 36, "h3": 26, "h4": 20, "body-lg": 18, "body": 16, "body-sm": 14, "caption": 12 },
+  "headlineByLength": { "<=4 words": 72, "5-7 words": 56, ">=8 words": 40, "canvas": 1080 },
+  "space": [4, 8, 12, 16, 24, 32, 48, 64, 96, 128],
+  "radius": { "xs": 4, "sm": 8, "md": 14, "lg": 22, "pill": 999 },
+  "shadow": {
+    "sm": "0 1px 2px rgba(15,42,27,0.08)",
+    "md": "0 6px 14px -4px rgba(15,42,27,0.18)",
+    "lg": "0 18px 40px -12px rgba(15,42,27,0.28)",
+    "stamp-jade": "4px 4px 0 0 #17482D",
+    "stamp-mustard": "4px 4px 0 0 #E9AB0F",
+    "stamp-card-md": "12px 12px 0 0 #E9AB0F",
+    "stamp-card-lg": "16px 16px 0 0 #E9AB0F"
+  },
+  "social": { "safeInset": 64, "mastheadReserve": 128, "bottomReserve": 112, "ornamentWidth": 140, "ornamentBleed": 36 },
+  "ornamentByGround": {
+    "cream":   ["flower-1", "tulip-mixed", "rose"],
+    "white":   ["flower-1", "tulip-mixed", "rose"],
+    "jade":    ["flower-1"],
+    "mustard": ["tulip-mixed", "rose"]
+  },
+  "ornamentFiles": {
+    "flower-1": "ornaments/ornament-flower-coral-mustard.png",
+    "tulip-mixed": "ornaments/ornament-tulip-mixed.png",
+    "rose": "ornaments/icon-rose-mixed.png"
+  },
+  "motion": { "ease-out": "cubic-bezier(0.22,0.7,0.25,1)", "ease-bounce": "cubic-bezier(0.34,1.56,0.64,1)", "fast": 140, "base": 220, "slow": 420 }
+}

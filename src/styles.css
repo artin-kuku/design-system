@@ -1,0 +1,169 @@
+/* KUKU Design System — Base styles + component classes
+   Import once:  import "@kuku/design-system/styles.css";
+   (This file @imports fonts.css and tokens.css.) */
+
+@import url("./fonts.css");
+@import url("./tokens.css");
+
+/* ---------- Element defaults ---------- */
+html, body {
+  background: var(--bg-default);
+  color: var(--fg-default);
+  font-family: var(--font-body);
+  font-size: var(--body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4 {
+  font-family: var(--font-body);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  margin: 0 0 var(--space-4);
+  color: var(--color-jade);
+  text-wrap: balance;
+}
+h1 { font-size: var(--h1); }
+h2 { font-size: var(--h2); }
+h3 { font-size: var(--h3); }
+h4 { font-size: var(--h4); }
+p { margin: 0 0 var(--space-4); text-wrap: pretty; }
+p.lead { font-size: var(--body-lg); color: var(--fg-muted); }
+small, .caption {
+  font-size: var(--caption); letter-spacing: 0.06em; text-transform: uppercase;
+  font-weight: 700; color: var(--fg-muted);
+}
+a { color: var(--fg-link); text-decoration: underline; text-underline-offset: 3px; }
+a:hover { color: var(--color-jade-soft); }
+.farsi { font-family: var(--font-farsi); direction: rtl; }
+
+/* ---------- Display type (Dela Gothic One — ONE per composition) ---------- */
+.kk-display, .kk-display-1, .kk-display-2, .kk-display-hero {
+  font-family: var(--font-display); font-weight: 400; letter-spacing: -0.02em;
+  line-height: 0.95; text-transform: uppercase; color: var(--color-jade); margin: 0;
+}
+.kk-display-hero { font-size: var(--display-hero); }
+.kk-display-1    { font-size: var(--display-1); }
+.kk-display-2    { font-size: var(--display-2); }
+.kk-display em, .kk-display-1 em, .kk-display-2 em, .kk-display-hero em {
+  color: var(--color-mustard); font-style: normal;
+}
+
+/* ---------- Button ---------- */
+.kk-btn {
+  font-family: var(--font-body); font-weight: 700; font-size: 14px;
+  padding: 12px 22px; border: 0; border-radius: var(--radius-pill);
+  cursor: pointer; letter-spacing: 0.01em; line-height: 1;
+  display: inline-flex; align-items: center; gap: 8px;
+  transition: background var(--dur-base) var(--ease-out), transform var(--dur-fast) var(--ease-out);
+}
+.kk-btn:active { transform: translateY(1px); }
+.kk-btn--primary   { background: var(--color-jade); color: var(--color-white); }
+.kk-btn--primary:hover  { background: var(--color-jade-soft); }
+.kk-btn--primary:active { background: var(--color-jade-deep); }
+.kk-btn--secondary { background: var(--color-mustard); color: var(--color-jade); }
+.kk-btn--secondary:hover  { background: var(--color-mustard-dim); }
+.kk-btn--ghost     { background: transparent; color: var(--color-jade); border: 1.5px solid var(--color-jade); }
+.kk-btn--ghost:hover { background: rgba(23, 72, 45, 0.06); }
+.kk-btn--stamp     { background: var(--color-mustard); color: var(--color-jade); box-shadow: var(--shadow-stamp); }
+.kk-btn--stamp:active { box-shadow: 2px 2px 0 0 var(--color-jade); }
+.kk-btn:disabled, .kk-btn--disabled {
+  background: var(--color-isabelline); color: var(--fg-muted); cursor: not-allowed; box-shadow: none; transform: none;
+}
+.kk-btn--sm { font-size: 13px; padding: 9px 16px; }
+.kk-btn--lg { font-size: 16px; padding: 16px 28px; }
+
+/* ---------- Badge (pill) ---------- */
+.kk-badge {
+  font-family: var(--font-body); font-weight: 700; font-size: 12px; letter-spacing: 0.06em;
+  text-transform: uppercase; padding: 6px 12px; border-radius: var(--radius-pill);
+  display: inline-block; line-height: 1.2; white-space: nowrap;
+}
+.kk-badge--jade    { background: var(--color-jade); color: var(--color-white); }
+.kk-badge--mustard { background: var(--color-mustard); color: var(--color-jade); }
+.kk-badge--guava   { background: var(--color-guava); color: var(--color-white); }
+.kk-badge--iso     { background: var(--color-isabelline); color: var(--color-jade); }
+.kk-badge--outline { background: transparent; color: var(--color-jade); border: 1.5px solid var(--color-jade); }
+
+/* ---------- Stamp tag (screen-printed) ---------- */
+.kk-stamp-tag {
+  font-family: var(--font-body); font-weight: 700; font-size: 13px; letter-spacing: 0.04em;
+  text-transform: uppercase; padding: 8px 14px; border-radius: 6px;
+  background: var(--color-mustard); color: var(--color-jade); box-shadow: 3px 3px 0 0 var(--color-jade);
+  display: inline-block; line-height: 1.2;
+}
+
+/* ---------- Eyebrow (flat pill, NO shadow — used above headlines) ---------- */
+.kk-eyebrow {
+  display: inline-block; background: var(--color-mustard); color: var(--color-jade);
+  font-family: var(--font-body); font-weight: 800; font-size: 20px; letter-spacing: 0.16em;
+  text-transform: uppercase; padding: 10px 22px; border-radius: var(--radius-pill); white-space: nowrap;
+}
+.kk-eyebrow--on-mustard { background: var(--color-jade); color: var(--color-mustard); }
+
+/* ---------- Menu card ---------- */
+.kk-menu-card {
+  background: var(--color-white); border-radius: var(--radius-lg); padding: 14px;
+  box-shadow: var(--shadow-sm); display: flex; gap: 16px; align-items: center;
+  transition: box-shadow var(--dur-base) var(--ease-out);
+}
+.kk-menu-card:hover { box-shadow: var(--shadow-md); }
+.kk-menu-card__thumb {
+  width: 84px; height: 84px; border-radius: 16px; flex-shrink: 0; overflow: hidden;
+  background: var(--color-isabelline-warm); box-shadow: inset 0 0 0 1px rgba(15, 42, 27, 0.06);
+}
+.kk-menu-card__thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.kk-menu-card__body { min-width: 0; flex: 1; }
+.kk-menu-card__title {
+  font-family: var(--font-body); font-weight: 700; font-size: 16px; color: var(--color-jade);
+  margin: 0 0 3px; line-height: 1.15;
+}
+.kk-menu-card__desc { font-size: 13px; color: var(--fg-muted); margin: 0; line-height: 1.35; }
+.kk-menu-card__price {
+  margin-left: auto; font-family: var(--font-body); font-weight: 700; color: var(--color-jade);
+  font-size: 16px; align-self: center; white-space: nowrap;
+}
+
+/* ---------- Card (generic) ---------- */
+.kk-card {
+  background: var(--color-white); border-radius: var(--radius-lg); padding: var(--space-5);
+  box-shadow: var(--shadow-sm); position: relative;
+  transition: box-shadow var(--dur-base) var(--ease-out);
+}
+.kk-card:hover { box-shadow: var(--shadow-md); }
+.kk-card--jade { background: var(--color-jade); color: var(--color-white); }
+.kk-card--jade h1, .kk-card--jade h2, .kk-card--jade h3, .kk-card--jade h4 { color: var(--color-white); }
+.kk-card--mustard { background: var(--color-mustard); color: var(--color-jade); }
+
+/* ---------- Form inputs ---------- */
+.kk-field { display: flex; flex-direction: column; gap: 4px; }
+.kk-label {
+  font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700; color: var(--color-jade);
+}
+.kk-input, .kk-select, .kk-textarea {
+  font-family: var(--font-body); font-size: 14px; padding: 10px 12px; border-radius: 10px;
+  border: 1.5px solid var(--border-default); background: var(--color-white); color: var(--color-jade);
+  width: 100%; box-sizing: border-box;
+  transition: border-color var(--dur-fast) var(--ease-out), outline-color var(--dur-fast) var(--ease-out);
+}
+.kk-input:focus, .kk-select:focus, .kk-textarea:focus {
+  border-color: var(--color-jade); outline: 3px solid rgba(23, 72, 45, 0.15); outline-offset: 0;
+}
+.kk-input::placeholder, .kk-textarea::placeholder { color: #9aa49d; }
+.kk-input--filled { border-color: var(--color-jade); }
+.kk-input--error  { border-color: var(--color-guava); }
+.kk-help  { font-size: 12px; color: var(--fg-muted); }
+.kk-error { font-size: 12px; color: var(--color-guava-deep); font-weight: 500; }
+
+/* ---------- Ornament placement (the ONE approved treatment) ---------- */
+.kk-ornament-anchor { position: relative; }
+.kk-ornament {
+  position: absolute; pointer-events: none; z-index: 2; height: auto;
+}
+.kk-ornament--tr { top: 40px; right: -36px; width: 140px; }
+.kk-ornament--br { bottom: 56px; right: -36px; width: 140px; }
+
+/* ---------- Photo utility (face-safe crops) ---------- */
+.kk-photo { width: 100%; height: 100%; object-fit: cover; display: block; }
+.kk-photo--portrait { object-position: center 28%; }
+.kk-photo--food, .kk-photo--scene { object-position: center 50%; }

@@ -1,0 +1,40 @@
+/* KUKU Design System — @font-face
+   Import once at your app root:  import "@kuku/design-system/fonts.css";
+   Paths resolve relative to this file inside the npm package. */
+
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("../fonts/DelaGothicOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ygro Sans";
+  src: url("../fonts/YgroSansBeta-Book.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ygro Sans";
+  src: url("../fonts/YgroSansBeta-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ygro Sans";
+  src: url("../fonts/YgroSansBeta-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Persian / Farsi script — Gulzar, the only Farsi face (OFL, shipped locally) */
+@font-face {
+  font-family: "Gulzar";
+  src: url("../fonts/Gulzar-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}

@@ -1,0 +1,40 @@
+KUKU — Canva Brand Kit values
+Paste these into Brand Kit → Colors (name each one exactly as written).
+
+BRAND COLORS (add as one palette named "KUKU Core")
+Jade          #17482D
+Mustard       #E9AB0F
+Cream         #F7F1EA
+White         #FFFFFF
+
+ACCENT & STATES (second palette named "KUKU Accents")
+Guava         #CD5647
+Jade Deep     #0F3220
+Jade Soft     #2A6A45
+Mustard Dim   #C7900A
+Isabelline    #DDD3D2
+Ink           #0F2A1B
+Muted         #4A5A4F
+
+FONTS (Brand Kit → Fonts → Upload a font)
+Display        Dela Gothic One      fonts/DelaGothicOne-Regular.ttf   (also available inside Canva's font list)
+Body           Ygro Sans Book       fonts/YgroSansBeta-Book.ttf
+Body Medium    Ygro Sans Medium     fonts/YgroSansBeta-Medium.ttf
+Body Bold      Ygro Sans Bold       fonts/YgroSansBeta-Bold.ttf
+Farsi          Gulzar               fonts/Gulzar-Regular.ttf  (upload it; the only Farsi face)
+
+BRAND KIT TEXT STYLES
+Heading        Dela Gothic One  · size per length rule · ALL CAPS · letter spacing -2 · line height 0.92 · Jade (White on jade)
+Subheading     Ygro Sans Bold   · 36 · Jade · line height 1.1
+Body           Ygro Sans Book   · 16 · Ink · line height 1.5
+Eyebrow        Ygro Sans Bold   · 12 · UPPERCASE · letter spacing 16 · Jade on Mustard pill
+
+LOGOS (Brand Kit → Logos → upload all)
+logos/logo-lockup.svg
+logos/logo-lockup-white.svg
+logos/logo-lockup-alt.svg
+logos/wordmark-stacked-jade.png
+logos/wordmark-stacked-white.png
+logos/wordmark-horizontal-jade.png
+logos/wordmark-horizontal-white.png
+logos/logo-square.png

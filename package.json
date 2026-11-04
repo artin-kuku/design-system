@@ -1,0 +1,42 @@
+{
+  "name": "@kuku/design-system",
+  "version": "1.3.0",
+  "description": "KUKU — Persian Counter & Grill. Brand tokens, fonts, assets, and React components for Figma Make kits and production.",
+  "license": "UNLICENSED",
+  "private": false,
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./tokens.css": "./src/tokens.css",
+    "./fonts.css": "./src/fonts.css",
+    "./styles.css": "./src/styles.css",
+    "./tokens.json": "./tokens/tokens.json",
+    "./assets/*": "./assets/*",
+    "./fonts/*": "./fonts/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "assets",
+    "fonts",
+    "tokens",
+    "GUIDELINES.md",
+    "README.md"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "keywords": [
+    "kuku",
+    "design-system",
+    "figma-make",
+    "react",
+    "brand"
+  ]
+}
