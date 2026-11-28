@@ -2,6 +2,14 @@
 
 Two steps: set up the Brand Kit once, then work only from the templates. Never start from a blank Canva design or a Canva stock template — that's where off-brand work comes from.
 
+## 0. The design system is already in Canva
+
+Folder **KUKU Design System** — https://www.canva.com/folder/FAHcMHD7-I0 (Nov 2026). Everything from this pack is uploaded and sorted, so you can drag straight from it:
+
+01 Logos & wordmarks · 02 Mascots · 03 Ornaments · 04 Solid shapes (incl. cartouche masks) · 05 Stickers (sheet v2 + protein rounds) · 06 Ornament Grid & pattern (all nine grid presets, the slide spines, pattern tile, vine band) · 07 Photos · 08 Web (header wordmark, 320px ornaments, accent-strip ornaments, reviewer logos) · **KUKU Brand Brief** (this pack's `KUKU-BRAND.md` as a Canva doc).
+
+What the folder can't hold: brand colours, fonts and text styles live in the Brand Kit — do step 1 once.
+
 ## 1. Brand Kit (one time, ~10 min)
 
 Canva → **Brand** → **Brand Kit** → New kit "KUKU".
