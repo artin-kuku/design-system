@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Problem } from "@/components/ui";
 import { viewer } from "@/lib/auth";
 import { money, statusLabel } from "@/lib/format";
 import { searchListings } from "@/lib/queries";
+import { boardProblem, ensureSeed } from "@/lib/seed";
 
 export const metadata: Metadata = { title: "Pipeline" };
 
@@ -18,6 +20,8 @@ const COLUMNS = [
 export default async function PipelinePage() {
   const who = await viewer();
   if (!who) return null;
+  await ensureSeed();
+  if (boardProblem()) return <Problem message={boardProblem()} />;
   const { rows } = await searchListings({ tier: "board", limit: 80, offset: 0 });
   return (
     <main className="wrap">

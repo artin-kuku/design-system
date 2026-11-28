@@ -2,7 +2,7 @@ import "server-only";
 
 import { viewer } from "./auth";
 import { sql } from "./db";
-import { ensureSeed } from "./seed";
+import { boardProblem, ensureSeed } from "./seed";
 import type { ActivityItem, Broker, CheckItem, Comment, DocLink, Listing, Tallies, Vote } from "./types";
 
 function text(value: unknown): string {
@@ -41,6 +41,7 @@ async function ready() {
   const who = await viewer();
   if (!who) return null;
   await ensureSeed();
+  if (boardProblem()) return null;
   return who;
 }
 

@@ -15,7 +15,7 @@ import {
   slugify,
   statusLabel,
 } from "./format";
-import { ensureSeed } from "./seed";
+import { boardProblem, ensureSeed } from "./seed";
 
 function notice(path: string, code: string): never {
   const join = path.includes("?") ? "&" : "?";
@@ -27,6 +27,7 @@ async function writer(path: string) {
   if (!who) notice(path, "signin");
   if (who.stage === "preview") notice(path, "preview");
   await ensureSeed();
+  if (boardProblem()) notice(path, "board");
   return who;
 }
 

@@ -13,8 +13,13 @@ export type Viewer = {
 };
 
 export async function viewer(): Promise<Viewer | null> {
-  const incoming = await headers();
-  const identity = await getIdentity({ headers: incoming });
+  let identity;
+  try {
+    const incoming = await headers();
+    identity = await getIdentity({ headers: incoming });
+  } catch {
+    return null;
+  }
   if (!identity?.verified || typeof identity.sub !== "string" || identity.sub.length === 0) {
     return null;
   }

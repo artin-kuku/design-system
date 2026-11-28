@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { DocStack, Notice } from "@/components/ui";
+import { DocStack, Notice, Problem } from "@/components/ui";
 import { addComment, addLink, deleteComment, setCheck, setStatus, updateFacts, vote } from "@/lib/actions";
 import { viewer } from "@/lib/auth";
 import {
@@ -21,6 +21,7 @@ import {
   when,
 } from "@/lib/format";
 import { getSite } from "@/lib/queries";
+import { boardProblem, ensureSeed } from "@/lib/seed";
 
 function one(value: string | string[] | undefined): string {
   return (Array.isArray(value) ? value[0] : value ?? "").trim();
@@ -48,6 +49,8 @@ export default async function SitePage({
 }) {
   const who = await viewer();
   if (!who) return null;
+  await ensureSeed();
+  if (boardProblem()) return <Problem message={boardProblem()} />;
   const { slug } = await params;
   const sp = await searchParams;
   const site = await getSite(slug);
@@ -55,7 +58,8 @@ export default async function SitePage({
   const { listing, links, checks, broker, comments, votes } = site;
   const mine = votes.find((item) => item.author_sub === who.sub);
   const rent = listing.rent_monthly;
-  const orders = rent ? ordersAtRent(rent) : null;
+  const hurdle = rent ? ordersAtRent(rent) : null;
+  const orders = hurdle != null && Number.isFinite(hurdle) ? hurdle : null;
   const headroom = rent == null ? null : 11000 - rent;
   const statuses = listing.tier === "board" ? BOARD_STATUSES : (["new", "watch", "hold", "sent", "replied", "pass", ...ARCHIVE_STATUSES] as string[]);
   const thread = broker?.thread_url && broker.thread_url.startsWith("https://") ? broker.thread_url : "";

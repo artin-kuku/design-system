@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Notice } from "@/components/ui";
+import { Notice, Problem } from "@/components/ui";
 import { addListing } from "@/lib/actions";
 import { viewer } from "@/lib/auth";
 import { BOARD_STATUSES, statusLabel } from "@/lib/format";
+import { boardProblem, ensureSeed } from "@/lib/seed";
 
 export const metadata: Metadata = { title: "Add a door" };
 
@@ -17,6 +18,8 @@ export default async function AddPage({
 }) {
   const who = await viewer();
   if (!who) return null;
+  await ensureSeed();
+  if (boardProblem()) return <Problem message={boardProblem()} />;
   const sp = await searchParams;
   return (
     <main className="wrap">

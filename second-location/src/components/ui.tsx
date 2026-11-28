@@ -12,7 +12,18 @@ const NOTES: Record<string, string> = {
   full: "This door already has a full set of links.",
   status: "That status isn’t one we use.",
   missing: "That door isn’t on the board.",
+  board: "The board could not open. Reload and try again.",
 };
+
+export function Problem({ message }: { message: string }) {
+  return (
+    <main className="wrap">
+      <p className="eyebrow">Second counter</p>
+      <h1 className="page-title">The board could not open.</h1>
+      <p className="notice">{message}</p>
+    </main>
+  );
+}
 
 export function Notice({ code }: { code: string }) {
   const message = NOTES[code];

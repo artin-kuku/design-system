@@ -1,8 +1,9 @@
 import Link from "next/link";
-import { Notice, SiteCard } from "@/components/ui";
+import { Notice, Problem, SiteCard } from "@/components/ui";
 import { viewer } from "@/lib/auth";
 import { qs, when } from "@/lib/format";
 import { counts, linksFor, neighborhoods, recentActivity, searchListings, tallies } from "@/lib/queries";
+import { boardProblem, ensureSeed } from "@/lib/seed";
 import type { DocLink, Listing } from "@/lib/types";
 
 function one(value: string | string[] | undefined): string {
@@ -16,6 +17,8 @@ export default async function HomePage({
 }) {
   const who = await viewer();
   if (!who) return null;
+  await ensureSeed();
+  if (boardProblem()) return <Problem message={boardProblem()} />;
   const sp = await searchParams;
   const view = one(sp.view);
   const archive = view === "archive";
