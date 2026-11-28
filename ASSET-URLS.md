@@ -14,6 +14,7 @@ Upload `kuku-design-system-lite/` to a GitHub repo, then find-and-replace `artin
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/src/styles.css
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/src/tokens.css
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/src/tokens.js
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/src/web.css
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/tokens/tokens.json
 
 ## Fonts
@@ -168,6 +169,8 @@ Upload `kuku-design-system-lite/` to a GitHub repo, then find-and-replace `artin
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/cup-wrap-vine.png
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/kuku-pattern-tile-transparent.png
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/kuku-pattern-tile.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/spine-mascot-eating.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/spine-mascot-thumbsup.png
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/vine-band.png
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/vine-stems.png
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/vine.png
@@ -212,8 +215,24 @@ Upload `kuku-design-system-lite/` to a GitHub repo, then find-and-replace `artin
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/social/poster-slushie-diagonal.png
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/social/poster-slushie-headline-swap.png
 
+## Web (kukucafe.com, kuku.catering)
+
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/web/README.md
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/web/nav-wordmark-jade.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/web/orn-diamond-320.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/web/orn-rosette-320.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/web/orn-tulip-mixed-320.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/web/press-google-reviews.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/web/press-google-white.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/web/press-infatuation.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/web/press-yelp.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/web/strip-bird.svg
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/web/strip-flower-paisley.svg
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/web/strip-tulip-stem.svg
+
 ## Photos
 
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/photos/cafe-storefront.jpg
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/photos/catering-table-chef.jpg
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/photos/chef-samovar.jpg
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/photos/dish-adasi.jpg
@@ -232,6 +251,9 @@ Upload `kuku-design-system-lite/` to a GitHub repo, then find-and-replace `artin
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/photos/dish-tahchin-stand.jpg
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/photos/fesenjan.jpg
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/photos/mahicheh-tulips.jpg
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/photos/offer-boxed-beef-kabob.jpg
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/photos/offer-family-style-tahchin.jpg
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/photos/offer-special-events-chef.jpg
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/photos/owners-portrait.jpg
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/photos/spread-mahicheh.jpg
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/photos/tahchin-closeup.jpg

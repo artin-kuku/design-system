@@ -21,6 +21,8 @@ import { Button, Badge, StampTag, Eyebrow, Display, Farsi, Card, MenuCard,
 
 Set the page background to `var(--color-cream)` (`#F7F1EA`). Pure white is for cards only.
 
+Building a web page or a 1920×1080 slide? Also load the live sites' parts: `import "@kuku/design-system/web.css";` (classes prefixed `kw-`, see **Web** and **Slides** below).
+
 ## Color — the 50 / 30 / 20 rule
 
 - **Jade `#17482D`** is the dominant color, ~50% of any composition. It IS the brand.
@@ -144,13 +146,72 @@ Reference: `socialSeries.bulgogi*`. 1080×1350, five slides: Hook → Reveal →
 - **TOND** (hot sauce): a product line, not a brand — same palette and type, Farsi تند leads the Latin name, KUKU endorses in a jade band. Assets in `tond.*`.
 - **Motion** (reels, end frames): the garden (`pattern.*`) is already moving — leaves flap ≤4.8°, flowers sway ≤4.6°; one event per piece; display lines land 0.35s apart (jade · mustard · guava on cream); Farsi writes itself in word by word. 220ms ease-out for Latin type. Never scale-pop.
 
+## Web — kukucafe.com & kuku.catering
+
+Both live sites are the reference for any web page. They are separate on purpose: **kukucafe.com** is the restaurant (QR codes at the counter send guests there; Order Now goes straight to the Cash App / Square ordering page), **kuku.catering** is catering. Each links to the other — "Get Catering" in the cafe nav opens kuku.catering in a new window; the catering footer and cafe sign point back to the cafe.
+
+**Shared parts** (build new pages from these and the tokens):
+- **Ratings row** — the reviewers' own Google and Yelp logos (`web.pressGoogleWhite`, `web.pressGoogleReviews`, `web.pressYelp`), the score in mustard, the count beneath. Never recolour or redraw a reviewer's logo, and keep the numbers current (4.9 · 300+ on Google, 4.8 · 200+ on Yelp, checked 27 Nov 2026).
+- **"They said it"** — The Infatuation's line in jade with guava quotation marks, then a drifting reel of jade review cards with five mustard stars and a 6px mustard stamp (`--shadow-stamp-review`). Quote exactly.
+- **Stamped photo card** — real photos, 22px radius, 12px mustard stamp (`--shadow-stamp-photo`; jade on mustard).
+- **Marquee** — a tilted line of mustard Dela on jade ("Gone KUKU yet?").
+- **Accent strip** — the Ornament Grid as one row (`web.strip*` SVGs keep their own inks).
+- **Eyebrow pills**, **pill buttons**, a **text link** as the second action, Ygro Sans for everything but the headline.
+
+**kuku.catering** — lead-first, "Feed the whole crowd." Sticky cream nav (wordmark · Family Style · Boxed Meals · Special Events · Menu & Prices · Contact · *Choose Your Catering*) → jade hero with eyebrow, Dela headline, description, mustard button + text link, ratings row, stamped photo and a rosette medallion on the seam → **Choose how we cater.** three offer cards (Family Style · Boxed Meals · Special Events, photos `photos.offer*`; prices are allowed here) → **How it works.** three numbered steps on white → **Cooked by Reza and Shahla.** portrait + check list → "They said it" → mustard **Planning regular meals?** band with the thumbs-up mascot → the cafe sign (marquee, mascot, address, pill links) → the accent strip → jade footer. Service pages use a smaller hero (40–48px); Menu & Prices and Contact use a text-led one (36–44px). Phones get a burger labelled "Menu", a tray of three service pills under the bar, and a jade price bar fixed at the foot of the order flows.
+
+**kukucafe.com** — order-first. Transparent header over a photo hero (horizontal wordmark, Home · Menu · Our Story · Get Catering · Gift Cards · Contact Us, a mustard ORDER ONLINE pill) → "Persian Roots. Bold Tastes. Local Love." with ORDER NOW and the ratings → a jade wave edge → **Two ways to eat KUKU.** on jade: the cafe card on cream, the catering card on mustard → "They said it" → "Get Ready to get KUKU'd!" on mustard → "Taste the Culture." over the pattern → marquee → cream footer with the mascot, the address in Dela, social icons and the newsletter.
+
+**Web type:** hero headline Dela uppercase 46–56px; section `h2` clamp(28px, 3.4vw, 38px); body 17/1.55; eyebrow 12px, .12em tracking. **Layout:** `--layout-wrap` 1160px, `--layout-gutter`, section padding clamp(52px, 7vw, 96px), sticky header `--layout-nav-height` 72px. **Focus:** 3px mustard outline, 3px offset; fields add the jade border and `--focus-halo`. **Motion:** hero copy rises in turn, photos settle onto their stamp, strip ornaments stamp in one by one, the mascot rises into bands; all of it stops under `prefers-reduced-motion`.
+
+**Farsi on web:** none in heroes. Gulzar 400 only, guava on light, mustard on jade, ~1.2× the Latin — in menu rows and greetings.
+
+### `web.css` — the `kw-` classes
+
+Classes map 1:1 to the live sites (`kw-btn` = `.btn` on kuku.catering, `kw-offer` = `.offer` …). Every value comes from `tokens.css`. The React components keep their `kk-` classes; don't mix the two in one page.
+
+| Part | Classes |
+| --- | --- |
+| Buttons | `kw-btn` + `kw-btn-primary` · `kw-btn-mustard` · `kw-btn-ghost` · `kw-btn-stamp`, sizes `kw-btn-sm` / `kw-btn-lg`; `kw-textlink`; `kw-pill-link`; `kw-on-jade` on jade |
+| Eyebrow | `kw-eyebrow`, `kw-on-mustard` |
+| Photo | `kw-photo-card`, `kw-tall`, `kw-on-mustard` |
+| Header | `kw-nav`, `kw-nav-in`, `kw-nav-logo`, `kw-nav-links` |
+| Hero | `kw-hero`, `kw-hero-grid`, `kw-hero-sub`, `kw-hero-actions`, `kw-hero-orn`, `kw-proof` |
+| Sections | `kw-wrap`, `kw-section`, `kw-white`, `kw-section-head` |
+| Offers | `kw-offers`, `kw-offer`, `kw-offer-body`, `kw-offer-sub`, `kw-cue`, `kw-offer-ex` |
+| Steps · checks · split | `kw-steps`, `kw-step` · `kw-check` · `kw-split`, `kw-split-copy` |
+| Reviews | `kw-said-*` |
+| Band | `kw-band`, `kw-band-in`, `kw-band-mascot` |
+| Marquee · cafe sign | `kw-mq-*` · `kw-cafe-*` |
+| Accent strip | `kw-accent-strip` (`kw-12`), `kw-tile` + `kw-tile-white` / `-guava` / `-mustard` / `-jade` |
+| Footer | `kw-footer`, `kw-footer-grid`, `kw-fine` |
+| Forms | `kw-field`, `kw-help`, `kw-field-err`, `kw-invalid`, `kw-chips`, `kw-chip` |
+| Two ways | `kw-ways`, `kw-way`, `kw-way-btn` |
+
+**Open items (not yet decided — don't treat either side as the rule):**
+- Hover: the brand rule below says buttons darken and never move; the live kuku.catering buttons rise 2px onto `--shadow-lift` and mustard lightens to `--color-mustard-hover`, press scales to 98%. `web.css` carries the live behaviour.
+- Emoji: kuku.catering's marquee puts 😜 / 😋 before each phrase (`kw-mq-emoji`), against the emoji-only-on-social rule.
+- kukucafe.com still uses Poppins as a stand-in for Ygro Sans and a cream of `#F7F6F3`, and its white-on-mustard ORDER buttons fall short on contrast (about 2:1).
+
+## Slides — the 1920 × 1080 deck
+
+Reference: the second-location business plan (Nov 2026). Classes in `web.css`.
+
+- **Grounds:** cream slides (jade titles, one guava accent word) and jade slides (white type, mustard numbers and accent words) — `kw-slide`, `kw-slide kw-jade`.
+- **Ornament spine:** the Ornament Grid as one column, 154px wide down the left edge (`pattern.spineMascotEating` / `pattern.spineMascotThumbsup`, class `kw-slide-spine`); content starts at 224px, right margin 88px.
+- **Eyebrow:** an uppercase mustard pill, 24px Ygro Bold, 3.8px tracking (`kw-slide-eyebrow`).
+- **Type:** display 120 (Dela, `kw-slide-display`) · number 72 (`kw-slide-number`) · title 56 (`kw-slide-title`) · statement 44 · body 32 · caption 24 — Ygro Sans.
+- **Frames and boxes:** 3px jade keyline, `--radius-slide` (6px), `--shadow-stamp-photo`; on jade the keyline drops (`kw-frame`, `kw-box`, `kw-box-jade`).
+- **Footer row:** the source of every number on the left from 224px (`kw-slide-src`), the page number on the right (`kw-slide-num`), both 24px muted (cream on jade). Every figure carries its source.
+- **Farsi** on slides follows the say-it pattern: Gulzar 64px in mustard on jade, then `say it · tah-CHEEN`.
+
 ## Layout
 
 - 12-column grid on web. Generous white (or isabelline) space. KUKU never feels cluttered.
 - Cartouche shapes (`shapes.*` masks, `stickers.cartouche*`) may break the grid — let one hang into a margin. Don't fake a cartouche with `border-radius`.
 - Borders: none, or 1.5px solid jade. No hairline gray dividers — use cream-vs-white surface contrast.
 - Shadows: soft elevation (`sm/md/lg`) for cards and floating UI; hard-edge stamp for stickers, badges, CTAs. No inner shadows, no neumorphism.
-- Radii: cards 14/22px, primary CTAs pill, secondary 14px, inputs 10px.
+- Radii: cards 14/22px, primary CTAs pill, secondary 14px, inputs 10px (`--radius-field`), slide frames 6px (`--radius-slide`).
 - Transparency: only a 60% jade overlay on hero photography to lift white type, or a cream-to-transparent protection band behind text on a photo.
 
 ## Motion
