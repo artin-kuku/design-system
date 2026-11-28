@@ -1,7 +1,7 @@
 import "server-only";
 
-import { readFile } from "node:fs/promises";
-import { transaction, type Query } from "./db";
+import seedData from "../../data/seed.json";
+import { applySchema, transaction, type Query } from "./db";
 
 type SeedLink = { kind: string; label: string; url: string };
 type SeedBroker = {
@@ -48,13 +48,28 @@ type SeedFile = {
 };
 
 let pending: Promise<void> | undefined;
+let problem = "";
+
+export function boardProblem(): string {
+  return problem;
+}
+
+export function safeMessage(error: unknown): string {
+  const raw = error instanceof Error ? error.message : "The board could not open.";
+  return raw.replace(/postgres(?:ql)?:\/\/\S+/gi, "database").slice(0, 280);
+}
 
 export function ensureSeed(): Promise<void> {
   if (!pending) {
-    pending = runSeed().catch((error: unknown) => {
-      pending = undefined;
-      throw error;
-    });
+    pending = runSeed().then(
+      () => {
+        problem = "";
+      },
+      (error: unknown) => {
+        pending = undefined;
+        problem = safeMessage(error);
+      },
+    );
   }
   return pending;
 }
@@ -81,9 +96,13 @@ async function insertChunks(
   }
 }
 
+function nil(value: unknown): unknown {
+  return value === undefined ? null : value;
+}
+
 async function runSeed(): Promise<void> {
-  const raw = await readFile("data/seed.json", "utf8");
-  const seed = JSON.parse(raw) as SeedFile;
+  await applySchema();
+  const seed = seedData as SeedFile;
   await transaction(async (query) => {
     if (process.env.DATABASE_URL?.trim()) {
       await query("select pg_advisory_xact_lock(7272742)");
@@ -128,12 +147,12 @@ async function runSeed(): Promise<void> {
         item.zip || "",
         item.tier,
         item.status,
-        item.rank,
+        nil(item.rank),
         item.headline || "",
         item.summary || "",
         item.watchouts || "",
         item.sqft || "",
-        item.rent_monthly,
+        nil(item.rent_monthly),
         item.rent_label || "",
         item.rent_note || "",
         Boolean(item.rent_all_in),

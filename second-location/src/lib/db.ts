@@ -1,22 +1,42 @@
 import "server-only";
 
 import { readdir, readFile } from "node:fs/promises";
-import { PGlite } from "@electric-sql/pglite";
+import type { PGlite } from "@electric-sql/pglite";
 import pg from "pg";
+import { SCHEMA_SQL } from "./schema";
 
 const databaseUrl = process.env.DATABASE_URL?.trim() ?? "";
 let pool: pg.Pool | undefined;
 let local: Promise<PGlite> | undefined;
+let schemaReady: Promise<void> | undefined;
 
 export type Query = <T = Record<string, unknown>>(text: string, params?: unknown[]) => Promise<T[]>;
 
 async function startLocal(): Promise<PGlite> {
+  const { PGlite } = await import("@electric-sql/pglite");
   const db = new PGlite();
   const files = (await readdir("migrations").catch(() => [])).filter((file) => file.endsWith(".sql")).sort();
   for (const file of files) {
     await db.exec(await readFile(`migrations/${file}`, "utf8"));
   }
   return db;
+}
+
+export function applySchema(): Promise<void> {
+  schemaReady ??= runSchema().catch((error: unknown) => {
+    schemaReady = undefined;
+    throw error;
+  });
+  return schemaReady;
+}
+
+async function runSchema(): Promise<void> {
+  if (databaseUrl !== "") {
+    pool ??= new pg.Pool({ connectionString: databaseUrl, max: 5 });
+    await pool.query(SCHEMA_SQL);
+    return;
+  }
+  await (await database()).exec(SCHEMA_SQL);
 }
 
 async function database(): Promise<PGlite> {
