@@ -169,6 +169,15 @@ Upload `kuku-design-system-lite/` to a GitHub repo, then find-and-replace `artin
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/cup-wrap-vine.png
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/kuku-pattern-tile-transparent.png
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/kuku-pattern-tile.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/grids/grid-original.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/grids/grid-phone.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/grids/grid-square-logo.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/grids/grid-square.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/grids/grid-story.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/grids/grid-strip-logo-5.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/grids/grid-strip-logo-wide.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/grids/grid-strip-logo.png
+- https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/grids/grid-strip.png
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/spine-mascot-eating.png
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/spine-mascot-thumbsup.png
 - https://raw.githubusercontent.com/artin-kuku/design-system/main/assets/pattern/vine-band.png
