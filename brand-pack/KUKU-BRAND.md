@@ -168,6 +168,12 @@ Finished, printer-approved work lives in `print/` and `menu/`. When you need a m
 - **TOND** — `print/tond/`: the hot-sauce label. Same palette, Farsi leads, KUKU endorses in the jade band. Don't invent a second brand.
 - **Motion** — garden already moving in the wind, one event, three display lines one beat apart, Farsi writes itself in. Export vertical at 2160×3840. Sprites and the master pattern tile are in `pattern/`.
 
+## 7d. Web pages & slides (Nov 2026)
+
+**Web** — kukucafe.com (the restaurant, order-first) and kuku.catering (catering, lead-first) are the reference for any page; they stay separate and link to each other. Shared parts: a jade hero with one Dela headline, a mustard pill button plus a text link, the **ratings row** (Google and Yelp's own logos from `web/`, score in mustard — keep the numbers current), the **stamped photo card** (22px radius, 12px mustard stamp), **"They said it"** (The Infatuation's line, then jade review cards with five mustard stars), the **"Gone KUKU yet?" marquee** on jade, and the **accent strip** — the Ornament Grid as one row (`grids/grid-strip*.png`). Never recolour or redraw a reviewer's logo. Prices are fine on the catering site; never on social.
+
+**Slides (1920×1080)** — cream slides with jade titles and one guava accent word, or jade slides with white type and mustard numbers. The Ornament Grid runs down the left edge as a 154px spine (`pattern/spine-mascot-*.png`); content starts at 224px. Eyebrow: a mustard pill, uppercase, wide tracking. Photos and boxes: 3px jade keyline, 6px radius, 12px mustard stamp. Every number carries its source in the footer row, page number bottom-right.
+
 ## 8. Layout
 
 - **Headline → one paragraph → one CTA. No more.** Secondary information goes in a caption or a second piece.
@@ -226,7 +232,8 @@ Every surface has a recipe in `RECIPES.md` and a fill-in master in `templates/`.
 | Print flyer / poster | Letter (scale to 11×17, 18×24) | cream | `templates/flyer-letter.html` |
 | Catering one-pager | Letter | cream | `templates/catering-onepager.html` |
 | Email newsletter | 600 wide | cream, jade header | `templates/email-newsletter.html` |
-| Slide deck | 1920×1080 | jade title, cream content | `templates/deck-title.html`, `deck-content.html` |
+| Slide deck | 1920×1080 | jade title, cream content, grid spine on the left | `templates/deck-title.html`, `deck-content.html` · `pattern/spine-*.png` · §7d |
+| Web page | 1160 content width | cream, jade hero | kukucafe.com / kuku.catering · `web/` · §7d |
 | Signage & banners | per printer | jade | `print/` dielines + banner PDFs |
 | Pattern (packaging, walls, profile tiles, bands) | native PNG | tile checker | `grids/` + `GRIDS.md` · `pattern/kuku-pattern-tile.png` |
 | Menu (print) | Letter, 2 sides | cream + jade wave | `menu/` + README → MENUS |

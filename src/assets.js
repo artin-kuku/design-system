@@ -93,6 +93,8 @@ export const pattern = {
   birdFlying:      assetUrl("pattern/bird-coral-flying.png"),
   birdPerched:     assetUrl("pattern/bird-coral-perched.png"),
   cupWrap:         assetUrl("pattern/cup-wrap-vine.png"),
+  spineMascotEating:   assetUrl("pattern/spine-mascot-eating.png"),   // 616×4312 grid column for slides — run at 154px down the left edge
+  spineMascotThumbsup: assetUrl("pattern/spine-mascot-thumbsup.png"),
 };
 
 /* ---- Menu-only art ---- */
@@ -210,6 +212,25 @@ export const photos = {
   dishTahchinStand: { src: assetUrl("photos/dish-tahchin-stand.jpg"), kind: "food" },
   bulgogiTahchinCutout: { src: assetUrl("photos/dish-bulgogi-tahchin-cutout.png"), kind: "cutout" }, // transparent, for seams
   bulgogiTahchinCake:   { src: assetUrl("photos/dish-bulgogi-tahchin-cake.jpg"), kind: "food" },
+  offerFamilyStyle:     { src: assetUrl("photos/offer-family-style-tahchin.jpg"), kind: "scene" },  // kuku.catering offer cards (3:2)
+  offerBoxedBeefKabob:  { src: assetUrl("photos/offer-boxed-beef-kabob.jpg"),     kind: "food" },
+  offerSpecialEvents:   { src: assetUrl("photos/offer-special-events-chef.jpg"),  kind: "scene" },
+  cafeStorefront:       { src: assetUrl("photos/cafe-storefront.jpg"),            kind: "scene" },  // kukucafe.com "Visit us"
+};
+
+/* ---- Web: files the live sites (kukucafe.com, kuku.catering) use, as served ---- */
+export const web = {
+  navWordmarkJade:  assetUrl("web/nav-wordmark-jade.png"),   // sticky header, 26–29px tall
+  ornRosette320:    assetUrl("web/orn-rosette-320.png"),     // hero medallion + strip tiles
+  ornDiamond320:    assetUrl("web/orn-diamond-320.png"),
+  ornTulipMixed320: assetUrl("web/orn-tulip-mixed-320.png"),
+  stripTulipStem:   assetUrl("web/strip-tulip-stem.svg"),    // accent-strip ornaments keep their own inks
+  stripBird:        assetUrl("web/strip-bird.svg"),
+  stripFlowerPaisley: assetUrl("web/strip-flower-paisley.svg"),
+  pressGoogleWhite:   assetUrl("web/press-google-white.png"),   // reviewers' own logos: never recolour or redraw
+  pressGoogleReviews: assetUrl("web/press-google-reviews.png"),
+  pressYelp:          assetUrl("web/press-yelp.png"),
+  pressInfatuation:   assetUrl("web/press-infatuation.png"),
 };
 
 /* ---- Ornament ↔ ground pairing matrix (never mustard-on-mustard / green-on-jade) ---- */
